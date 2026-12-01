@@ -4,7 +4,7 @@
 
 Senior AI Engineer and hands-on tech lead. I build governed agentic AI platforms for banks, trading firms and regulated enterprises, on top of 20 years of production C#/.NET, Python and Java.
 
-📍 Almaty Kazahstan (UTC+5) and Yerevan Armenia (UTC+4) · Remote across EU, UK, UAE and Australia · Open to on-site and relocation · **Available now, full-time or contract**
+📍 Almaty Kazahstan (UTC+5) and Abu Dhabi UAE (UTC+4) · Remote across EU, UK, UAE and Australia · Open to on-site and relocation · **Available now, full-time or contract**
 
 [![Email](https://img.shields.io/badge/Email-hi%40sergego.com-D14836?logo=maildotru&logoColor=white)](mailto:hi@sergego.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sergeizhuravlev-0A66C2)](https://linkedin.com/in/sergeizhuravlev)
@@ -42,6 +42,20 @@ Runs Claude Code, Codex, Gemini and GLM as one queue, with MCP and A2A interface
 
 - **[FinCore](https://github.com/sergiovision/FinCore)** [![Stars](https://img.shields.io/github/stars/sergiovision/FinCore?style=flat&label=%E2%98%85)](https://github.com/sergiovision/FinCore): self-hosted trading and personal-finance back office with a MetaTrader 5 bridge and real-time WebSockets. `.NET 10` `Angular`. This is the legacy demo; [the current product is here](https://capitaltools.app/fincore).
 - **[MQLConnector](https://github.com/sergiovision/MQLConnector)**: low-latency C++20 messaging for MetaTrader 5 [Design](https://github.com/sergiovision/MQLConnector/blob/HEAD/docs/DESIGN.md)
+
+#### Custom builds on top of FinCore
+
+FinCore is a base you can extend. Two examples of what I build to order:
+
+**Your own Machine Learning price prediction models.** Plug any scikit-learn style regressor, statistical model (ETS, ARIMA, ARCH) or Hidden Markov Monte Carlo simulation into the chart. Forecasts, confidence bands, volatility analysis and backtests run side by side on any symbol and timeframe.
+
+<img src="FinCoreMLForecast.png" alt="FinCore ML forecast: XAUUSD H1 chart with ETS, HMM Monte Carlo and ML regressor forecasts plus a confidence band" width="80%" />
+
+**Your own highly secured crypto wallet, embedded in FinCore.** A hot wallet that can only send to your allowlist or into a guarded swap. Multi-chain balances (BTC, ETH, ERC-20, TRON), quoted swaps with slippage limits, trading-signal mirroring and a full transaction log.
+
+<img src="FinCoreWallet.png" alt="FinCore crypto wallet: multi-chain balances, guarded swaps, signal mirror and transaction history" width="80%" />
+
+→ **Need a custom model, wallet or trading tool?** [hi@sergego.com](mailto:hi@sergego.com)
 
 ## Where I've done it
 
